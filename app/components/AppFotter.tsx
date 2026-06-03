@@ -71,15 +71,15 @@ const AppFotter = () => {
                 placeholder="Enter your email"
                 className="w-full border border-gray-300 rounded-full py-2 px-4 text-sm outline-none"
               />
-              <button className="mt-4 px-4 py-1 bg-yellow-300 rounded-full font-medium">
+              <button className="mt-4 px-4 py-1 bg-orange-500 text-white rounded-full font-medium">
                 Subscribe
               </button>
             </div>
           </div>
         </div>
-          <div className="border-t border-gray-300 mt-8 pt-3 text-center text-sm text-gray-500">
-            © 2026 Travel Website. All rights reserved.
-          </div>
+        <div className="border-t border-gray-300 mt-8 pt-3 text-center text-sm text-gray-500">
+          © 2026 Travel Website. All rights reserved.
+        </div>
       </div>
     </footer>
   );
